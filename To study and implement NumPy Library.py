@@ -225,8 +225,6 @@ print(np.sum(stats)) #calculates and prints the sum of all elements in the NumPy
 
 sum(sum(stats))
 
-Date = 28/07/25
-
 #**Reorganizing Arrays**
 
 before = np.array([[1,2,3,4],[5,6,7,8]])
@@ -250,6 +248,3 @@ print(h1)
 print(h2)
 
 np.hstack((h1,h2))
-
-
-
